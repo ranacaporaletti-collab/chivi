@@ -1,0 +1,2 @@
+# chivi
+analisis de sistemas
